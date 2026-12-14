@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --radkart-green-dark: #074d23;
+    --radkart-green: #0b6e31;
+    --radkart-green-light: #159447;
+    --radkart-mint: #ebf6ef;
+    --radkart-mint-border: #cde7d7;
+  }
+
+  html {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    scroll-behavior: smooth;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: 'Plus Jakarta Sans', 'Inter', sans-serif;
+  }
+}
+
+.heartbeat-bg {
+  background-image: radial-gradient(circle at 20% 20%, rgba(11, 110, 49, 0.06) 0%, transparent 50%),
+    radial-gradient(circle at 80% 80%, rgba(21, 148, 71, 0.08) 0%, transparent 50%);
+}
